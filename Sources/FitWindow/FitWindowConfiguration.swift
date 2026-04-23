@@ -58,7 +58,7 @@ public struct FitWindowConfiguration: Sendable {
         maxSize:           CGSize       = .zero,
         maxScreenFraction: CGFloat      = 0.90,
         contentPadding:    EdgeInsets   = EdgeInsets(top: 0, leading: 0, bottom: 0, trailing: 0),
-        animated:          Bool         = true,
+        animated:          Bool         = false,   // instant by default — resize animation is distracting
         animationDuration: TimeInterval = 0.22,
         keepCentered:      Bool         = false,
         resizeThreshold:   CGFloat      = 1.0,
